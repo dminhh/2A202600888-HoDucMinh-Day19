@@ -1,0 +1,6155 @@
+{
+  "triples": [
+    {
+      "subject": "United States",
+      "relation": "INCREASED",
+      "object": "electric vehicle market",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "GROWN",
+      "object": "from a few thousand vehicles in 2010 to more than 315,000 vehicles sold annually from 2018 to 2020",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "2020",
+      "relation": "REPORTED",
+      "object": "electric share of new vehicle sales was approximately 2.4%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "2019",
+      "relation": "REPORTED",
+      "object": "electric share of new vehicle sales was about 2%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States with zero-emission vehicle (ZEV) regulations",
+      "relation": "HAD",
+      "object": "combined new electric vehicle share of 5%",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States without ZEV regulations",
+      "relation": "HAD",
+      "object": "1.3% average electric vehicle share",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "States with ZEV regulations",
+      "relation": "RESPONSIBLE_FOR",
+      "object": "about two-thirds of 2020 U.S. electric vehicle sales",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Metropolitan areas with the greatest electric vehicle uptake",
+      "relation": "HAD",
+      "object": "strong mix of state, city, and utility promotion actions",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "top 11 metropolitan areas",
+      "relation": "HAD",
+      "object": "substantial consumer incentives ranging from $1,500 to more than $5,500",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "200 most populous metropolitan areas",
+      "relation": "AVERAGED",
+      "object": "10% electric share and 935 public chargers per million population",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "U.S. population",
+      "relation": "LIVES_IN",
+      "object": "an area with just 20% of the public charging availability in those top-ten markets",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "ten areas with the highest uptake",
+      "relation": "AVERAGED",
+      "object": "430 workplace chargers per million population",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "half of the U.S. population",
+      "relation": "LIVES_IN",
+      "object": "an area with less than 10% of this leading benchmark",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "electric vehicle growth",
+      "relation": "LINKED_TO",
+      "object": "greater availability of public and workplace charging",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "consumer incentives",
+      "relation": "REMAIN",
+      "object": "important for market development",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "ICCT",
+      "relation": "HAS_SHARE",
+      "object": "latest research and analysis",
+      "source_doc": "doc_1"
+    },
+    {
+      "subject": "Kelley Blue Book",
+      "relation": "REPORTED",
+      "object": "Electric vehicle (EV) sales growth in the U.S. continues to slow",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Kelley Blue Book",
+      "relation": "REPORTED",
+      "object": "Americans bought 268,909 new electric vehicles",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "EV share",
+      "relation": "DECREASED",
+      "object": "7.3%",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Sales in Q1",
+      "relation": "INCREASED",
+      "object": "2.6% year over year",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Sales in Q1",
+      "relation": "DECREASED",
+      "object": "15.2% compared to Q4 2023",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "REPORTED",
+      "object": "notably lower global deliveries in Q1 2024",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "DECREASED",
+      "object": "13.3% year over year",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Tesla's share",
+      "relation": "DECREASED",
+      "object": "51.3%",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Tesla's average transaction price",
+      "relation": "DECREASED",
+      "object": "$52,315",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Incentive spending on EVs",
+      "relation": "INCREASED",
+      "object": "notably in the past year",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Leasing",
+      "relation": "INCREASED",
+      "object": "27% of all EVs were leased",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Inflation Reduction Act",
+      "relation": "OFFERS",
+      "object": "$7,500 incentive",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "BMW",
+      "relation": "ACHIEVED",
+      "object": "more than 50% year-over-year growth in EV sales",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Cadillac",
+      "relation": "ACHIEVED",
+      "object": "more than 50% year-over-year growth in EV sales",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "Ford",
+      "relation": "ACHIEVED",
+      "object": "more than 50% year-over-year growth in EV sales",
+      "source_doc": "doc_2"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "PRODUCES",
+      "object": "zero tailpipe emissions",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "plug-in hybrid electric vehicles",
+      "relation": "PRODUCES",
+      "object": "no tailpipe emissions",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "Hybrid electric vehicle",
+      "relation": "HAS_SHARE",
+      "object": "emissions benefits vary by vehicle model",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "INCREASED",
+      "object": "life cycle emissions advantage",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "Electricity Sources and Emissions Tool",
+      "relation": "REPORTED",
+      "object": "life cycle emissions of individual vehicle models",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "National Renewable Energy Laboratory",
+      "relation": "REPORTED",
+      "object": "batteries may last 12 to 15 years",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "battery warranties",
+      "relation": "OFFERED_BY",
+      "object": "manufacturers of electric vehicles",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "battery prices",
+      "relation": "DECREASED",
+      "object": "as battery technologies improve",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "purchase prices for EVs",
+      "relation": "INCREASED",
+      "object": "can be significantly higher",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "federal Clean Vehicle Tax Credits",
+      "relation": "AVAILABLE_TO",
+      "object": "consumers",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "LOCATED_IN",
+      "object": "geographic areas with low-polluting energy sources",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "energy costs for EVs",
+      "relation": "DECREASED",
+      "object": "generally lower than conventional vehicles",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "battery technologies",
+      "relation": "MATURED",
+      "object": "as production volumes increase",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "initial costs",
+      "relation": "OFFSET_BY",
+      "object": "fuel cost savings",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "federal tax credits",
+      "relation": "AVAILABLE_TO",
+      "object": "consumers",
+      "source_doc": "doc_3"
+    },
+    {
+      "subject": "EIA",
+      "relation": "FOUNDED_BY",
+      "object": "U.S. Department of Energy",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "LOCATED_IN",
+      "object": "Washington, D.C.",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "PRODUCES",
+      "object": "energy data",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "HAS_SHARE",
+      "object": "energy market analysis",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "PARTNERED_WITH",
+      "object": "energy companies",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "INCREASED",
+      "object": "energy forecasts",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "REPORTED",
+      "object": "greenhouse gas data",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "Sells",
+      "object": "energy reports",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "ACQUIRED_BY",
+      "object": "U.S. government",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "INVESTED_IN",
+      "object": "energy infrastructure",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "LEADS",
+      "object": "energy information",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "COMPETES_WITH",
+      "object": "other energy data providers",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "ACHIEVED",
+      "object": "comprehensive energy analysis",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "LOCATED_IN",
+      "object": "GitHub",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "PRODUCES",
+      "object": "monthly energy forecasts",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "EIA",
+      "relation": "DECREASED",
+      "object": "energy emissions",
+      "source_doc": "doc_4"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "REPORTED",
+      "object": "EV volume growth might be sluggish",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "FORECASTS",
+      "object": "global battery electric vehicle (BEV) volume will grow 12% this year",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Europe",
+      "relation": "GROWTH",
+      "object": "-1%",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "China",
+      "relation": "GROWTH",
+      "object": "+6%",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "GROWTH",
+      "object": "+26%",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "FORECASTS",
+      "object": "global EV adoption to 33% by 2030",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "PENETRATION",
+      "object": "37% by 2030",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Europe",
+      "relation": "PENETRATION",
+      "object": "40% by 2030",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "China",
+      "relation": "PENETRATION",
+      "object": "48% by 2030",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "ANALYZES",
+      "object": "new sales penetration across major segments",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Inflation Reduction Act (IRA)",
+      "relation": "BENEFITS",
+      "object": "needed to achieve EV penetration",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "U.S. EV market",
+      "relation": "CHARACTERIZED_AS",
+      "object": "having entered an air pocket",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Citi",
+      "relation": "DEVELOPS",
+      "object": "EV penetration matrix",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "seven nameplates",
+      "relation": "ACCOUNT_FOR",
+      "object": "around 70% of total sales",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "SEES",
+      "object": "current EV sentiment as too negative",
+      "source_doc": "doc_5"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "PARTNERED_WITH",
+      "object": "WSP USA",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Inflation Reduction Act",
+      "relation": "FOUNDED_IN",
+      "object": "2024",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "PRODUCES",
+      "object": "electric vehicles",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "INCREASED",
+      "object": "$188 billion",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "HAS_SHARE",
+      "object": "195,000 direct EV-related jobs",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Georgia",
+      "relation": "LEADS",
+      "object": "$31.2 billion in EV investments",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Georgia",
+      "relation": "LEADS",
+      "object": "38,700 announced jobs",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Michigan",
+      "relation": "HAS_SHARE",
+      "object": "more than $20 billion in announced manufacturing investments",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "North Carolina",
+      "relation": "INCREASED",
+      "object": "$9 billion in announced EV investments",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Illinois",
+      "relation": "INCREASED",
+      "object": "EV investments and announced jobs",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "U.S. manufacturing facilities",
+      "relation": "PRODUCES",
+      "object": "EV and battery production capacity",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "HAS_SHARE",
+      "object": "more than 3 million members",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "LOCATED_IN",
+      "object": "United States",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "LOCATED_IN",
+      "object": "China",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "LOCATED_IN",
+      "object": "Mexico",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Environmental Defense Fund",
+      "relation": "LOCATED_IN",
+      "object": "Indonesia",
+      "source_doc": "doc_6"
+    },
+    {
+      "subject": "Ilaria Mazzocco",
+      "relation": "TESTIFIED_BEFORE",
+      "object": "U.S.-China Economic and Security Review Commission",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "largest automotive market in the world",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "electric vehicles (EVs)",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Chinese companies",
+      "relation": "GROWTH",
+      "object": "electric vehicle sector",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Vehicles made in China",
+      "relation": "COMPETES_WITH",
+      "object": "incumbent automotive companies",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "CHALLENGED_BY",
+      "object": "growing Chinese EV exports",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "China",
+      "relation": "ACHIEVED",
+      "object": "successful industrial policy in EV industry",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Chinese EV firms",
+      "relation": "INTERNATIONALIZATION",
+      "object": "trends in exports",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Government interventions",
+      "relation": "ENABLED",
+      "object": "domestic industry growth",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Technological advancements",
+      "relation": "MAGNIFIED",
+      "object": "consumer acceptance of EVs",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Existing automotive companies",
+      "relation": "DISMISSED",
+      "object": "EV technology",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Ilaria Mazzocco",
+      "relation": "REPORTED",
+      "object": "implications for the United States",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "global EV market",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Cost of vehicles made in China",
+      "relation": "UNDERMINES",
+      "object": "production efforts in the U.S.",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Subsidies",
+      "relation": "SUPPORTED",
+      "object": "EV industry growth in China",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "SHAPING",
+      "object": "automotive sector globally",
+      "source_doc": "doc_7"
+    },
+    {
+      "subject": "Electric vehicles (EVs)",
+      "relation": "PRODUCES",
+      "object": "no tailpipe emissions",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "Electric vehicles (EVs)",
+      "relation": "HAS_SHARE",
+      "object": "87%–91% of the energy from the battery",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "Gasoline vehicles",
+      "relation": "HAS_SHARE",
+      "object": "16–25% of the energy from gasoline",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "EPA",
+      "relation": "PARTNERED_WITH",
+      "object": "Department of Energy",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "EPA’s Power Profiler",
+      "relation": "LOCATED_IN",
+      "object": "interactive web page",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "renewables",
+      "relation": "FOUNDED_IN",
+      "object": "2020",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "Argonne National Laboratory",
+      "relation": "REPORTED",
+      "object": "emissions for both a gasoline car and an EV",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "EVs",
+      "relation": "DECREASED",
+      "object": "total GHG emissions compared to gasoline cars",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "gasoline car",
+      "relation": "COMPETES_WITH",
+      "object": "electric vehicle",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "electricity",
+      "relation": "PRODUCES",
+      "object": "carbon pollution",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "coal",
+      "relation": "PRODUCES",
+      "object": "carbon pollution",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "natural gas",
+      "relation": "PRODUCES",
+      "object": "carbon pollution",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "wind",
+      "relation": "PRODUCES",
+      "object": "renewable energy",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "solar",
+      "relation": "PRODUCES",
+      "object": "renewable energy",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "EV manufacturing",
+      "relation": "INCREASED",
+      "object": "carbon pollution compared to gasoline car",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "lifetime of the vehicle",
+      "relation": "DECREASED",
+      "object": "total GHG emissions associated with EVs",
+      "source_doc": "doc_8"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PRODUCES",
+      "object": "proprietary research",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LEADS",
+      "object": "live webcast series",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Tanya Ott",
+      "relation": "HOSTS",
+      "object": "Deloitte's webcast series",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "INVESTED_IN",
+      "object": "new electrified models",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "INCREASED",
+      "object": "sales over two-million-vehicle mark",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "COVID-19",
+      "relation": "DISRUPTED",
+      "object": "global sales and manufacturing",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "REPORTED",
+      "object": "electric vehicle market forecast",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "LOCATED_IN",
+      "object": "major market",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "OEMs",
+      "relation": "COMPETES_WITH",
+      "object": "new-entrant OEMs",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte Insights app",
+      "relation": "PROVIDES",
+      "object": "information",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "HAS_SHARE",
+      "object": "CPE credits",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "ACHIEVED",
+      "object": "significant growth leading up to 2030",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PARTNERED_WITH",
+      "object": "research centers",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "Sells",
+      "object": "personalized content",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LOCATED_IN",
+      "object": "automotive industry",
+      "source_doc": "doc_9"
+    },
+    {
+      "subject": "Bloomberg",
+      "relation": "PRODUCES",
+      "object": "business and financial information",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric Vehicle Outlook",
+      "relation": "FOUNDED_IN",
+      "object": "annual long-term publication",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "global EV market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Thailand",
+      "relation": "INVESTED_IN",
+      "object": "electric vehicle market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "India",
+      "relation": "INVESTED_IN",
+      "object": "electric vehicle market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Turkey",
+      "relation": "INVESTED_IN",
+      "object": "electric vehicle market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Brazil",
+      "relation": "INVESTED_IN",
+      "object": "electric vehicle market",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "INCREASED",
+      "object": "sales globally",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Electric commercial vehicles",
+      "relation": "LEADS",
+      "object": "high levels of electrification",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "EV targets",
+      "relation": "DECREASED",
+      "object": "automakers' timelines",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "charging points",
+      "relation": "INCREASED",
+      "object": "in various countries",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "BloombergNEF",
+      "relation": "REPORTED",
+      "object": "electric vehicle market trends",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "Eco-Movement",
+      "relation": "PARTNERED_WITH",
+      "object": "BloombergNEF",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "AFDC",
+      "relation": "PARTNERED_WITH",
+      "object": "BloombergNEF",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "EVCIPA",
+      "relation": "PARTNERED_WITH",
+      "object": "BloombergNEF",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "PRODUCES",
+      "object": "low-cost models for local buyers",
+      "source_doc": "doc_10"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "REPORTED",
+      "object": "revenue of $26.0 billion",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "INCREASED",
+      "object": "revenue by 18% from the previous quarter",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "INCREASED",
+      "object": "revenue by 262% from a year ago",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "REPORTED",
+      "object": "GAAP earnings per diluted share of $5.98",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "INCREASED",
+      "object": "GAAP earnings per diluted share by 21% from the previous quarter",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "INCREASED",
+      "object": "GAAP earnings per diluted share by 629% from a year ago",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "PARTNERED_WITH",
+      "object": "companies and countries",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "PRODUCES",
+      "object": "artificial intelligence",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "INCREASED",
+      "object": "quarterly cash dividend by 150%",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "SOLD",
+      "object": "common stock at $0.10 per share",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "ACQUIRED_BY",
+      "object": "employees and investors",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "LOCATED_IN",
+      "object": "data centers",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "HAS_SHARE",
+      "object": "nine additional shares of common stock",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "LEADS",
+      "object": "the next wave of growth",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "PRODUCES",
+      "object": "Hopper platform",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "NVIDIA",
+      "relation": "PRODUCES",
+      "object": "Blackwell platform",
+      "source_doc": "doc_11"
+    },
+    {
+      "subject": "Polestar Automotive Holding UK PLC",
+      "relation": "REPORTED",
+      "object": "preliminary unaudited financial and operational results for the three and nine months ended September 30, 2023",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "FOUNDED_IN",
+      "object": "Sweden",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "LOCATED_IN",
+      "object": "Gothenburg",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "REVENUE",
+      "object": "1,844.4 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "COST_OF_SALES",
+      "object": "(1,823.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "GROSS_PROFIT",
+      "object": "21.2 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "GROSS_MARGIN",
+      "object": "1.1%",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "SELLING_GENERAL_ADMIN_EXPENSE",
+      "object": "(684.9) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "RESEARCH_AND_DEVELOPMENT_EXPENSE",
+      "object": "(136.2) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "OPERATING_LOSS",
+      "object": "(735.0) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "ADJUSTED_OPERATING_LOSS",
+      "object": "(735.0) million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "GLOBAL_VOLUMES",
+      "object": "41,817",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "LOCATIONS",
+      "object": "157",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "SERVICE_POINTS",
+      "object": "1,135",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "Polestar",
+      "relation": "ENDING_CASH",
+      "object": "951.1 million U.S. dollars",
+      "source_doc": "doc_12"
+    },
+    {
+      "subject": "VinFast Auto Ltd.",
+      "relation": "FOUNDED_BY",
+      "object": "Vingroup",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "LOCATED_IN",
+      "object": "Vietnam",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "PRODUCES",
+      "object": "electric vehicles",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "REPORTED",
+      "object": "strong third-quarter results",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "DELIVERED",
+      "object": "21,912 vehicles",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "INCREASED",
+      "object": "115% year-over-year",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "REVENUE",
+      "object": "US$511.6 million",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "INCREASED",
+      "object": "49.3% year-over-year",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "ACHIEVED",
+      "object": "top-selling automotive brand in Vietnam",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "Madam Thuy Le",
+      "relation": "LEADS",
+      "object": "VinFast",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "Ms. Lan Anh Nguyen",
+      "relation": "LEADS",
+      "object": "VinFast",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "HAS_SHARE",
+      "object": "80,000-vehicle delivery target",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "INVESTED_IN",
+      "object": "$3.5 billion injection",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "COMPETES_WITH",
+      "object": "international competitors",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "VinFast",
+      "relation": "PARTNERED_WITH",
+      "object": "Vingroup",
+      "source_doc": "doc_13"
+    },
+    {
+      "subject": "ZEEKR Intelligent Technology Holding Limited",
+      "relation": "FOUNDED_BY",
+      "object": "Geely Group",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "LOCATED_IN",
+      "object": "HANGZHOU, China",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "PRODUCES",
+      "object": "battery electric vehicles",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "DELIVERED",
+      "object": "33,059 vehicles",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "INCREASED",
+      "object": "99% from April 2023",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "INCREASED",
+      "object": "115% from May 2023",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR 001 2024",
+      "relation": "LAUNCHED_BY",
+      "object": "ZEEKR",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR 009 Grand",
+      "relation": "LAUNCHED_BY",
+      "object": "ZEEKR",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "Mr. Andy An",
+      "relation": "LEADS",
+      "object": "ZEEKR",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "ACHIEVED",
+      "object": "new quarterly record high",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "SOLD",
+      "object": "best-selling brand in the battery electric vehicle market",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "HAS_SHARE",
+      "object": "230,000 vehicles full-year goal",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "COMPETES_WITH",
+      "object": "battery electric vehicle market",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "INCREASED",
+      "object": "117% year-over-year deliveries",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "PRODUCES",
+      "object": "feature-rich models",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "ZEEKR",
+      "relation": "EXPANDS",
+      "object": "ultra-fast charging ecosystem",
+      "source_doc": "doc_14"
+    },
+    {
+      "subject": "IEA",
+      "relation": "FOUNDED_IN",
+      "object": "2024",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "HAS_SHARE",
+      "object": "15% lower in 2023 than in 2021-2022",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "BYD",
+      "relation": "HAS_SHARE",
+      "object": "15% lower in 2023",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "EV companies",
+      "relation": "PRODUCES",
+      "object": "vehicles and batteries",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Russia's War on Ukraine",
+      "relation": "INCREASED",
+      "object": "supply chain disruptions",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "market capitalisation of pure play EV makers",
+      "relation": "INCREASED",
+      "object": "from USD 100 billion in 2020 to USD 1 trillion at the end of 2023",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "market capitalisation of battery makers",
+      "relation": "INCREASED",
+      "object": "significantly over the same period",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "LEADS",
+      "object": "the trend in EV market capitalisation",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "investment in EV companies",
+      "relation": "INCREASED",
+      "object": "more than for others",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "competition among OEMs",
+      "relation": "DECREASED",
+      "object": "investor confidence",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "data sets",
+      "relation": "PROVIDED_BY",
+      "object": "IEA",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "IEA",
+      "relation": "LOCATED_IN",
+      "object": "Paris",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Global EV Outlook 2024",
+      "relation": "REPORTED",
+      "object": "by IEA",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "COP28",
+      "relation": "TRACKING",
+      "object": "the Energy Outcomes",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Energy Efficiency and Demand",
+      "relation": "PARTNERED_WITH",
+      "object": "Climate Change",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Net Zero Emissions",
+      "relation": "ACHIEVED",
+      "object": "through decarbonisation enablers",
+      "source_doc": "doc_15"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "LOCATED_IN",
+      "object": "Stuttgart",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Group AG",
+      "relation": "ACHIEVED",
+      "object": "solid 2023 financial results",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Group AG",
+      "relation": "PRODUCES",
+      "object": "eSprinter",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Group AG",
+      "relation": "PRODUCES",
+      "object": "new E-Class",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Cars",
+      "relation": "INCREASED",
+      "object": "Return on Sales (RoS) of 12.6%",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Vans",
+      "relation": "INCREASED",
+      "object": "Return on Sales (RoS) of 15.1%",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz Mobility",
+      "relation": "INCREASED",
+      "object": "Return on Equity (RoE) of 12.3%",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "DECREASED",
+      "object": "EBIT from €20.5 billion to €19.7 billion",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "INCREASED",
+      "object": "Free Cash Flow of €11.3 billion",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "INCREASED",
+      "object": "Net Liquidity of €31.7 billion",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "INVESTED_IN",
+      "object": "property, plant and equipment totaling €3.7 billion",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "INVESTED_IN",
+      "object": "Research & Development expenditure of €10.0 billion",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "ACQUIRED_BY",
+      "object": "SAE Level 3 certification",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Mercedes-Benz AG",
+      "relation": "PARTNERED_WITH",
+      "object": "Nevada and California for testing L3 systems",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Ola Källenius",
+      "relation": "LEADS",
+      "object": "Mercedes-Benz AG",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "Martin Brudermüller",
+      "relation": "LEADS",
+      "object": "Supervisory Board",
+      "source_doc": "doc_16"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "PRODUCES",
+      "object": "zero tailpipe emissions",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "plug-in hybrid electric vehicles",
+      "relation": "PRODUCES",
+      "object": "no tailpipe emissions",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "Hybrid electric vehicle",
+      "relation": "HAS_SHARE",
+      "object": "emissions benefits vary by vehicle model",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "INCREASED",
+      "object": "life cycle emissions advantage",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "Electricity Sources and Emissions Tool",
+      "relation": "REPORTED",
+      "object": "life cycle emissions of individual vehicle models",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "National Renewable Energy Laboratory",
+      "relation": "REPORTED",
+      "object": "batteries may last 12 to 15 years",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "battery warranties",
+      "relation": "OFFERED_BY",
+      "object": "manufacturers of electric vehicles",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "battery prices",
+      "relation": "DECREASED",
+      "object": "as battery technologies improve",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "purchase prices for EVs",
+      "relation": "INCREASED",
+      "object": "can be significantly higher",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "federal Clean Vehicle Tax Credits",
+      "relation": "AVAILABLE_TO",
+      "object": "consumers",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "LOCATED_IN",
+      "object": "geographic areas with low-polluting energy sources",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "energy costs for EVs",
+      "relation": "DECREASED",
+      "object": "generally lower than conventional vehicles",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "battery technologies",
+      "relation": "MATURED",
+      "object": "as production volumes increase",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "initial costs",
+      "relation": "OFFSET_BY",
+      "object": "fuel cost savings",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "federal tax credits",
+      "relation": "AVAILABLE_TO",
+      "object": "fleets",
+      "source_doc": "doc_17"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "PRODUCES",
+      "object": "Decarbonisation of road transport",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "ACQUIRED_BY",
+      "object": "Global EV Outlook 2024",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Global Emissions",
+      "relation": "INCREASED",
+      "object": "Electric vehicle market",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "Electric vehicle sales growth",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "European countries",
+      "relation": "COMPETES_WITH",
+      "object": "Electric vehicle markets",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "U.S. states",
+      "relation": "COMPETES_WITH",
+      "object": "Electric vehicle markets",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Net Zero Emissions",
+      "relation": "ACHIEVED",
+      "object": "2050 Scenario",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "SOLD",
+      "object": "One in five new cars in 2024",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "DECREASED",
+      "object": "CO2 emissions from cars",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Developing countries",
+      "relation": "DECREASED",
+      "object": "Electric vehicle sales",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Charging Infrastructure",
+      "relation": "HAS_SHARE",
+      "object": "Electric vehicle market growth",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Policies",
+      "relation": "INCREASED",
+      "object": "Growth in electric vehicle markets",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "LOCATED_IN",
+      "object": "Road transport sector",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "PARTNERED_WITH",
+      "object": "Clean energy initiatives",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "REPORTED",
+      "object": "Sales growth in recent years",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "Electric Vehicles",
+      "relation": "FOUNDED_IN",
+      "object": "Recent years",
+      "source_doc": "doc_18"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "FOUNDED_BY",
+      "object": "Daniel Barel",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "LOCATED_IN",
+      "object": "TEL-AVIV",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "PRODUCES",
+      "object": "electric vehicle platforms",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REEcornerTM",
+      "relation": "PRODUCES",
+      "object": "modular vehicle platform",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "PARTNERED_WITH",
+      "object": "industry leaders",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "INCREASED",
+      "object": "market footprint",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "ACHIEVED",
+      "object": "numerous milestones",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "LEADS",
+      "object": "transformation of the automotive space",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "Sells",
+      "object": "commercial EVs",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "HAS_SHARE",
+      "object": "DaaS",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "INVESTED_IN",
+      "object": "charging infrastructure",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "COMPETES_WITH",
+      "object": "ICE fleets",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "REPORTED",
+      "object": "financial results for the fourth quarter of 2021",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "FOUNDED_IN",
+      "object": "2019",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "REE Automotive Ltd.",
+      "relation": "FOUNDED_IN",
+      "object": "2020",
+      "source_doc": "doc_19"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "REPORTED",
+      "object": "financial results and business updates for the quarter ended March 31, 2023",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "FOUNDED_BY",
+      "object": "Michael Lohscheller",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "FOCUSES_ON",
+      "object": "North American market",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "PRODUCES",
+      "object": "hydrogen fuel cell trucks",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "PARTNERED_WITH",
+      "object": "Iveco Group",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Iveco Group",
+      "relation": "ACQUIRED_BY",
+      "object": "Nikola Corporation's stake in the European manufacturing joint venture",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Iveco Group",
+      "relation": "HAS_SHARE",
+      "object": "20.6 million shares of Nikola common stock",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "LEADS",
+      "object": "energy transition",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "California",
+      "relation": "INTRODUCED",
+      "object": "strong regulations mandating zero-emissions vehicles",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "SELLS",
+      "object": "stake in the European manufacturing joint venture",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Voltera Power",
+      "relation": "PARTNERED_WITH",
+      "object": "Nikola Corporation",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "EQT",
+      "relation": "INVESTED_IN",
+      "object": "Voltera Power",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "ACHIEVED",
+      "object": "first-mover advantage",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "PRODUCES",
+      "object": "battery electric trucks",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "California Air Resources Board",
+      "relation": "REPORTED",
+      "object": "Advanced Clean Fleets regulation summary",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Nikola Corporation",
+      "relation": "CAPTURES",
+      "object": "sizeable share of the commercial trucking market",
+      "source_doc": "doc_20"
+    },
+    {
+      "subject": "Cox Automotive Dealer Sentiment Index",
+      "relation": "REPORTED",
+      "object": "stable from Q1 to Q2 2024",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "Q2 current market index score",
+      "relation": "HAS_SHARE",
+      "object": "42",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "index",
+      "relation": "DECREASED",
+      "object": "from 45 to 42",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "market outlook index",
+      "relation": "DECREASED",
+      "object": "from 51 to 44",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "profit index",
+      "relation": "INCREASED",
+      "object": "for the first time since Q3 2021",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "profit perceptions",
+      "relation": "HAS_SHARE",
+      "object": "36",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "cost index",
+      "relation": "HAS_SHARE",
+      "object": "at a record high",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "cost index",
+      "relation": "MATCHED",
+      "object": "the peak in Q2 2022",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "price pressure",
+      "relation": "DECREASED",
+      "object": "from Q1 but remains high",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "new-vehicle sales index",
+      "relation": "INCREASED",
+      "object": "with a Q2 reading of 53",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "Cox Automotive Chief Economist",
+      "relation": "LEADS",
+      "object": "Jonathan Smoke",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "dealers",
+      "relation": "AGREE",
+      "object": "that costs are increasing",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "inventory",
+      "relation": "HAS_SHARE",
+      "object": "returned to reasonable levels",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "interest rates",
+      "relation": "HIT",
+      "object": "a ceiling",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "dealer sentiment",
+      "relation": "IS",
+      "object": "likely worse than actual market conditions",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "retail vehicle sales",
+      "relation": "HAVE",
+      "object": "been fairly consistent so far this year",
+      "source_doc": "doc_21"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "Sells",
+      "object": "$540 now $319 for your first year",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "Sells",
+      "object": "$75 per month",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "HAS_SHARE",
+      "object": "over a million readers",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "LOCATED_IN",
+      "object": "Monday-Saturday",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "PRODUCES",
+      "object": "quality FT journalism",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "INCREASED",
+      "object": "20% savings",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Financial Times",
+      "relation": "OFFERED",
+      "object": "trial until 27 February 2025",
+      "source_doc": "doc_22"
+    },
+    {
+      "subject": "Cox Automotive",
+      "relation": "LEADS",
+      "object": "Q3 2024 Dealer Sentiment Index",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "U.S. automobile dealers",
+      "relation": "VIEWED",
+      "object": "market as weak",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Q3 market sentiment index",
+      "relation": "DROPPED",
+      "object": "40",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Q2 market sentiment index",
+      "relation": "WAS",
+      "object": "42",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Q1 market sentiment index",
+      "relation": "WAS",
+      "object": "45",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Jonathan Smoke",
+      "relation": "IS",
+      "object": "chief economist at Cox Automotive",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Franchised dealers",
+      "relation": "SENTIMENT INCREASED",
+      "object": "50",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Independent dealers",
+      "relation": "ACHIEVED",
+      "object": "37",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Q3 market outlook index",
+      "relation": "DROPPED",
+      "object": "42",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Q2 market outlook index",
+      "relation": "WAS",
+      "object": "44",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Dealer profitability index score",
+      "relation": "WAS",
+      "object": "34",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Profitability index for franchised dealers",
+      "relation": "HELD STEADY",
+      "object": "43",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Profitability index for independent dealers",
+      "relation": "MARKED",
+      "object": "30",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Cost index",
+      "relation": "REACHED",
+      "object": "77",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Profitability index peak",
+      "relation": "WAS",
+      "object": "60 in Q3 2021",
+      "source_doc": "doc_23"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "HAS_SHARE",
+      "object": "US$3.1 billion in tax credits",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "INVESTED_IN",
+      "object": "US$400 billion investment into clean energy",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "INCREASED",
+      "object": "government subsidies",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "INCREASED",
+      "object": "consumer sentiment",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "INCREASED",
+      "object": "popularity",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Federal government",
+      "relation": "PRODUCES",
+      "object": "US$7,500 tax credit on electric vehicle purchases",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "PLANS",
+      "object": "build at least 500,000 charging stations by 2030",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "REPORTED",
+      "object": "68 percent of respondents were very concerned about their carbon footprint",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Survey",
+      "relation": "REPORTED",
+      "object": "86 percent of respondents believe government should play a role in US energy strategy",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "COMPETES_WITH",
+      "object": "fossil fuel divestment movement",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "COMPETES_WITH",
+      "object": "anti-pipeline and fracking movement",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "PARTNERED_WITH",
+      "object": "Environmental, Social, and Corporate Governance (ESG) movement",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "LOCATED_IN",
+      "object": "United States",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "LOCATED_IN",
+      "object": "abroad",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "Electric Vehicle industry",
+      "relation": "PRODUCES",
+      "object": "charging stations",
+      "source_doc": "doc_24"
+    },
+    {
+      "subject": "US",
+      "relation": "PUBLISHED",
+      "object": "new restrictions on outbound investment to China",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "international market",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Joe Biden",
+      "relation": "LEADS",
+      "object": "US",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US government",
+      "relation": "HAS_SHARE",
+      "object": "national security concerns",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US-China relationship",
+      "relation": "COMPETES_WITH",
+      "object": "multinational companies",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US Department of Commerce",
+      "relation": "VISITED",
+      "object": "China",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Gina Raimondo",
+      "relation": "PARTNERED_WITH",
+      "object": "US Department of Commerce",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Janet Yellen",
+      "relation": "LEADS",
+      "object": "US Treasury",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US Treasury",
+      "relation": "INVESTED_IN",
+      "object": "bilateral economic relations",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Electric vehicles (EV)",
+      "relation": "PRODUCES",
+      "object": "new-energy vehicles",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US",
+      "relation": "INCREASED",
+      "object": "compliance burdens for multinational companies",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "China",
+      "relation": "SUPPORTS",
+      "object": "Russia",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Taiwan",
+      "relation": "REPORTED",
+      "object": "important flashpoint in US-China ties",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "US",
+      "relation": "DECREASED",
+      "object": "tensions in 2023",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "ACHIEVED",
+      "object": "willingness to keep bilateral economic relations stable",
+      "source_doc": "doc_25"
+    },
+    {
+      "subject": "Krane Funds Advisors, LLC",
+      "relation": "FOUNDED_BY",
+      "object": "KraneShares ETFs",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "PRODUCES",
+      "object": "innovative investment solutions",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "LOCATED_IN",
+      "object": "New York, NY",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "LOCATED_IN",
+      "object": "San Francisco, CA",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "LOCATED_IN",
+      "object": "London EC4V 4EG",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "China",
+      "relation": "INCREASED",
+      "object": "40% global EV sales",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "EV sales",
+      "relation": "INCREASED",
+      "object": "20% in 2024",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "1.3 billion internal combustion engine vehicles",
+      "relation": "REPORTED",
+      "object": "need to be replaced by EVs by 2040",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "40 million EVs",
+      "relation": "HAS_SHARE",
+      "object": "on the road today",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "Google",
+      "relation": "COMPETES_WITH",
+      "object": "Facebook",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "Facebook",
+      "relation": "COMPETES_WITH",
+      "object": "Netflix",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "Netflix",
+      "relation": "COMPETES_WITH",
+      "object": "Tesla",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "Derek Yan",
+      "relation": "REPORTED",
+      "object": "Palantir’s Future",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "PARTNERED_WITH",
+      "object": "local Chinese partners",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "PARTNERED_WITH",
+      "object": "China thought leaders",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "KraneShares",
+      "relation": "LEADS",
+      "object": "differentiated perspective on Chinese capital markets",
+      "source_doc": "doc_26"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "PARTNERED_WITH",
+      "object": "private sector",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "LEADS",
+      "object": "zero-emission fueling and transportation projects",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "PRODUCES",
+      "object": "effective zero-emission fueling programs",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "HAS_SHARE",
+      "object": "energy innovation",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The federal government",
+      "relation": "INVESTED_IN",
+      "object": "zero-emission EV charging and refueling infrastructure",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "Government funding",
+      "relation": "COMPLEMENTED_BY",
+      "object": "private investment",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "ACHIEVED",
+      "object": "standards and frameworks for the electric vehicle charging industry",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "Research",
+      "relation": "REPORTED",
+      "object": "most charging happens at home and work",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "Public sector support",
+      "relation": "INCREASED",
+      "object": "approaches such as curbside charging",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "SUPPORTS",
+      "object": "efficient rollout of zero-emission infrastructure",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "KICK-STARTING",
+      "object": "vital innovations in the private sector",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "HELP",
+      "object": "scale new mobility and energy technologies",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "Public funding",
+      "relation": "SUPPORTS",
+      "object": "charging projects before the financial break-even point",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "CULTIVATES",
+      "object": "knowledge, investment, and innovation from the private sector",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "DESIGNED_TO",
+      "object": "accelerate private sector collaboration",
+      "source_doc": "doc_27"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PRODUCES",
+      "object": "proprietary research",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LEADS",
+      "object": "live webcast series",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Tanya Ott",
+      "relation": "HOSTS",
+      "object": "Deloitte's webcast series",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "INVESTED_IN",
+      "object": "new electrified models",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "INCREASED",
+      "object": "sales over two-million-vehicle mark",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "COVID-19",
+      "relation": "DISRUPTED",
+      "object": "global sales and manufacturing",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "REPORTED",
+      "object": "electric vehicle market forecast",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "LOCATED_IN",
+      "object": "major market",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "OEMs",
+      "relation": "COMPETES_WITH",
+      "object": "new-entrant OEMs",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte Insights app",
+      "relation": "PROVIDES",
+      "object": "information",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "HAS_SHARE",
+      "object": "CPE credits",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "ACHIEVED",
+      "object": "significant growth leading up to 2030",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PARTNERED_WITH",
+      "object": "research centers",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "Sells",
+      "object": "personalized content",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LOCATED_IN",
+      "object": "My Deloitte Dashboard",
+      "source_doc": "doc_28"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "PARTNERED_WITH",
+      "object": "private sector",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "LEADS",
+      "object": "zero-emission fueling and transportation projects",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "PRODUCES",
+      "object": "effective zero-emission fueling programs",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "HAS_SHARE",
+      "object": "energy innovation",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The federal government",
+      "relation": "INVESTED_IN",
+      "object": "zero-emission EV charging and refueling infrastructure",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "Government funding",
+      "relation": "COMPLEMENTED_BY",
+      "object": "private investment",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "ACHIEVED",
+      "object": "standards and frameworks for the electric vehicle charging industry",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "Research",
+      "relation": "REPORTED",
+      "object": "most charging happens at home and work",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "SUPPORTS",
+      "object": "efficient rollout of zero-emission infrastructure",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "Public funding",
+      "relation": "SUPPORTS",
+      "object": "charging projects before the financial break-even point",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "KICK-STARTING",
+      "object": "vital innovations in the private sector",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "CULTIVATES",
+      "object": "knowledge, investment, and innovation from the private sector",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "HELP",
+      "object": "scale new mobility and energy technologies",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "DESIGNED_TO",
+      "object": "accelerate private sector collaboration",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "The Joint Office of Energy and Transportation",
+      "relation": "SETTING",
+      "object": "a strong foundation for the future of transportation and mobility in America",
+      "source_doc": "doc_29"
+    },
+    {
+      "subject": "Cox Automotive",
+      "relation": "PREDICTED",
+      "object": "EV sales in the US would surpass 1 million",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Kelley Blue Book",
+      "relation": "HAS_SHARE",
+      "object": "Cox Automotive",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "2023",
+      "relation": "RECORDED",
+      "object": "1.2 million US vehicle buyers opted for electric vehicles",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "2023",
+      "relation": "CAPTURED",
+      "object": "7.6% share of the total US vehicle market",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "2022",
+      "relation": "HAD",
+      "object": "5.9% share of the total US vehicle market",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Q4 2023",
+      "relation": "WITNESSED",
+      "object": "317,168 EVs sold",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Q4 2023",
+      "relation": "ACCOUNTED_FOR",
+      "object": "8.1% of all new car sales",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Cox Automotive research",
+      "relation": "FORECASTED",
+      "object": "EV sales to surpass 10% market share",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "TRIGGERED",
+      "object": "significant decrease in average transaction price for electric vehicles",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "DROPPED",
+      "object": "average price to USD 50,051",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "ICE vehicles",
+      "relation": "HAD",
+      "object": "average price of USD 48,759",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Broader auto industry",
+      "relation": "WITNESSED",
+      "object": "decline in average EV price to USD 50,798",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "SPARKED",
+      "object": "price war in the auto sector",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "January 2024",
+      "relation": "SAW",
+      "object": "average price paid for a new electric vehicle at USD 55,353",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "EV incentives",
+      "relation": "EXPERIENCED",
+      "object": "substantial increase",
+      "source_doc": "doc_30"
+    },
+    {
+      "subject": "Donald Trump",
+      "relation": "LEADS",
+      "object": "U.S.",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Donald Trump",
+      "relation": "REPORTED",
+      "object": "intention to dismantle the eco-friendly policies",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "FOUNDED_BY",
+      "object": "Green New Deal",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "EcoPro BM",
+      "relation": "DECREASED",
+      "object": "126,100 won",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "EcoPro BM",
+      "relation": "DECREASED",
+      "object": "11,900 won",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "EcoPro",
+      "relation": "DECREASED",
+      "object": "-5.87%",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Enchem",
+      "relation": "DECREASED",
+      "object": "-8.39%",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "LG Energy Solution",
+      "relation": "DECREASED",
+      "object": "-4.32%",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "HAS_SHARE",
+      "object": "government incentives",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "secondary battery industry",
+      "relation": "PRODUCES",
+      "object": "essential components for electric vehicles",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Green New Deal",
+      "relation": "AIMS_TO",
+      "object": "address climate change and economic inequality",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "INCREASED",
+      "object": "government incentives",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Trump's presidency",
+      "relation": "MARKED_BY",
+      "object": "deregulatory agenda",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Paris Climate Agreement",
+      "relation": "ACQUIRED_BY",
+      "object": "Donald Trump",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "automotive manufacturing sector",
+      "relation": "AFFECTED_BY",
+      "object": "withdrawal of support for electric vehicles",
+      "source_doc": "doc_31"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "REPORTED",
+      "object": "EV volume growth might be sluggish",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "FORECASTS",
+      "object": "global battery electric vehicle (BEV) volume will grow 12% this year",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "EXPECTED",
+      "object": "growth to accelerate starting next year",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Standard & Poor’s",
+      "relation": "COMPETES_WITH",
+      "object": "Citi Research",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "China",
+      "relation": "FORECASTS",
+      "object": "BEV sales growth through 2030",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Europe",
+      "relation": "HAS_SHARE",
+      "object": "40% EV adoption by 2030",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "HAS_SHARE",
+      "object": "37% EV adoption by 2030",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "PRESENTS",
+      "object": "EV penetration matrix",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "ANALYZES",
+      "object": "new sales penetration across major segments",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "U.S. EV market",
+      "relation": "CHARACTERIZED_AS",
+      "object": "having entered an air pocket",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Inflation Reduction Act (IRA)",
+      "relation": "HAS_EFFECT",
+      "object": "needed to achieve sales penetration",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "SEES",
+      "object": "current EV sentiment as too negative",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "NOTES",
+      "object": "demand growth will likely be stronger for PHEVs",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Citi Research",
+      "relation": "CHARACTERIZES",
+      "object": "U.S. EV market as uneven",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "seven nameplates",
+      "relation": "ACCOUNT_FOR",
+      "object": "around 70% of total sales",
+      "source_doc": "doc_32"
+    },
+    {
+      "subject": "Electric Vehicle (EV) market",
+      "relation": "INCREASED",
+      "object": "6.3M vehicles sold globally in 2021",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "EV sales growth",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "China",
+      "relation": "FOUNDED_IN",
+      "object": "154% growth compared to last year",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Germany",
+      "relation": "HAS_SHARE",
+      "object": "26% market shares",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "IDTechEx",
+      "relation": "PREDICTS",
+      "object": "9.6-fold increase in BEV & PHEV car sales by 2031",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Battery Capacity",
+      "relation": "INCREASED",
+      "object": "81% in China and Europe",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Battery Capacity",
+      "relation": "INCREASED",
+      "object": "71% in the US",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "US",
+      "relation": "HAS_SHARE",
+      "object": "43% higher average battery capacity than Europe",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "US",
+      "relation": "HAS_SHARE",
+      "object": "71% higher average battery capacity than China",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "IDTechEx",
+      "relation": "EXPECTED",
+      "object": "kWh demand from BEV & PHEV cars to be 21.8 times greater by 2031",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "SELLS",
+      "object": "as fast as they can be produced",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "IDTechEx",
+      "relation": "REPORTED",
+      "object": "significant growth across the globe",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "US",
+      "relation": "SETTING_ASIDE",
+      "object": "billions in incentives for consumers",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "China",
+      "relation": "RELEASING",
+      "object": "government schemes and incentives",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Europe",
+      "relation": "SETTING_UP",
+      "object": "CO2 targets and consumer subsidies",
+      "source_doc": "doc_33"
+    },
+    {
+      "subject": "Cox Automotive Dealer Sentiment Index",
+      "relation": "REPORTED",
+      "object": "U.S. automobile dealers view the market as increasingly weak",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Cox Automotive Dealer Sentiment Index",
+      "relation": "INCREASED",
+      "object": "sentiment score dropping to 40",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Franchised dealers",
+      "relation": "HAS_SHARE",
+      "object": "sentiment score of 50",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Independent dealers",
+      "relation": "HAS_SHARE",
+      "object": "sentiment score of 37",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Market outlook index",
+      "relation": "DECREASED",
+      "object": "falling to 42",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Franchised dealers",
+      "relation": "HAS_SHARE",
+      "object": "market outlook score of 49",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Independent dealers",
+      "relation": "HAS_SHARE",
+      "object": "market outlook score of 39",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Cost index",
+      "relation": "INCREASED",
+      "object": "hit a record high of 77",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Profitability",
+      "relation": "DECREASED",
+      "object": "continues to decline for independent dealers",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Electric vehicle (EV) sentiment",
+      "relation": "INCREASED",
+      "object": "saw a slight uptick in Q3",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Government-backed EV incentives",
+      "relation": "POSITIVELY_IMPACTED",
+      "object": "sales",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Political climate concerns",
+      "relation": "INCREASED",
+      "object": "noted by 44% of dealers",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Japan",
+      "relation": "INVESTED_IN",
+      "object": "$2.4 billion in subsidies to boost EV battery production",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Hyundai",
+      "relation": "PRODUCES",
+      "object": "2025 Ioniq 5 N",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Dealers",
+      "relation": "CITE",
+      "object": "rising operational costs as a key factor",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "Used-vehicle sales index",
+      "relation": "REPORTED",
+      "object": "stood at 43",
+      "source_doc": "doc_34"
+    },
+    {
+      "subject": "US",
+      "relation": "INCREASED",
+      "object": "sales of EVs",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "2017",
+      "relation": "FOUNDED_IN",
+      "object": "65,000 vehicles sold",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "2022",
+      "relation": "FOUNDED_IN",
+      "object": "800,000 vehicles sold",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "2023",
+      "relation": "INCREASED",
+      "object": "EV sales rose 51%",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "last year",
+      "relation": "REPORTED",
+      "object": "71% growth",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "LEADS",
+      "object": "the market with more than half of all EV sales",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "REPORTED",
+      "object": "its lowest quarterly earnings in two years",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "General Motors",
+      "relation": "HAS_SHARE",
+      "object": "goal of phasing out internal combustion engines by 2035",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "General Motors",
+      "relation": "DECREASED",
+      "object": "production goal of 400,000 EVs by mid-2024",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "Ford",
+      "relation": "DELAYED",
+      "object": "billions of dollars in EV investment",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "Elizabeth Krear",
+      "relation": "LEADS",
+      "object": "Electric Vehicle Practice at J.D. Power",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "October",
+      "relation": "REPORTED",
+      "object": "29.2% of new vehicle shoppers likely to consider an EV",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "US",
+      "relation": "INTRODUCED",
+      "object": "tax credits",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "Ashley Nunes",
+      "relation": "HAS_SHARE",
+      "object": "13 years' worth of electric vehicle prices",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "average price of an EV",
+      "relation": "INCREASED",
+      "object": "in inflation-adjusted dollars",
+      "source_doc": "doc_35"
+    },
+    {
+      "subject": "United States",
+      "relation": "INCREASED",
+      "object": "EV sales",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Alliance for Automotive Innovation",
+      "relation": "PRODUCES",
+      "object": "light-duty EV sales data",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "2023",
+      "relation": "ACHIEVED",
+      "object": "annual U.S. EV sales surpassed 1 million",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Q3 2023",
+      "relation": "INCREASED",
+      "object": "EV sales from Q3 2022",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "California",
+      "relation": "LEADS",
+      "object": "the country in EV sales",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "California",
+      "relation": "HAS_SHARE",
+      "object": "27% of sales",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "U.S. Environmental Protection Agency",
+      "relation": "REPORTED",
+      "object": "EV sales shares growth",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Ford",
+      "relation": "COMPETES_WITH",
+      "object": "other automakers in EV sales",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "BMW",
+      "relation": "INCREASED",
+      "object": "EV sales by 40%–60%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "INCREASED",
+      "object": "EV sales by 40%–60%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Volkswagen",
+      "relation": "INCREASED",
+      "object": "EV sales by 40%–60%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Toyota",
+      "relation": "INCREASED",
+      "object": "EV sales by 115%–125%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Stellantis",
+      "relation": "INCREASED",
+      "object": "EV sales by 115%–125%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "Hyundai",
+      "relation": "INCREASED",
+      "object": "EV sales by 150%–180%",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "2022",
+      "relation": "DECREASED",
+      "object": "EV sales compared to 2023",
+      "source_doc": "doc_36"
+    },
+    {
+      "subject": "The auto industry",
+      "relation": "COMPETES_WITH",
+      "object": "U.S. economy",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Auto production",
+      "relation": "HAS_SHARE",
+      "object": "overall manufacturing activity",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "1 million people",
+      "relation": "WORKS_IN",
+      "object": "the auto sector",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Vehicle purchases",
+      "relation": "PROVIDES",
+      "object": "3% of real GDP growth in the U.S.",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "ADOPTED_BY",
+      "object": "consumers",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Inflation Reduction Act",
+      "relation": "EXPECTED_TO_IMPACT",
+      "object": "EV demand and margins",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Car chip shortage",
+      "relation": "SHAPES",
+      "object": "the auto industry",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Nationwide Market Insights podcast",
+      "relation": "LISTENS_TO",
+      "object": "the auto market",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Consumers",
+      "relation": "FACE",
+      "object": "barriers like high upfront costs",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Auto loan rates",
+      "relation": "HIGHEST_IN",
+      "object": "several decades",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "New vehicle production",
+      "relation": "IMPROVED",
+      "object": "substantially",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Pandemic",
+      "relation": "LIMITED",
+      "object": "demand for cars and trucks",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Auto industry",
+      "relation": "SIGN_OF",
+      "object": "U.S. economy moving in the right direction",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Electric vehicle adoption",
+      "relation": "SURGE_IN",
+      "object": "2024",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Chip shortage",
+      "relation": "CAUSED",
+      "object": "new and used vehicle prices to surge",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Households",
+      "relation": "OWN",
+      "object": "at least one car",
+      "source_doc": "doc_37"
+    },
+    {
+      "subject": "Donald Trump",
+      "relation": "LEADS",
+      "object": "Republican Party",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Elon Musk",
+      "relation": "PARTNERED_WITH",
+      "object": "Donald Trump",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "J.D. Vance",
+      "relation": "COMPETES_WITH",
+      "object": "electric vehicles",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Biden",
+      "relation": "FOUNDED_IN",
+      "object": "2021",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "AAA",
+      "relation": "REPORTED",
+      "object": "average price of gas in January 2021 was $2.41",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "average price of gas",
+      "relation": "INCREASED",
+      "object": "46 percent",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "IMPACTED",
+      "object": "adoption curve in the U.S.",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Republican Party",
+      "relation": "HAS_SHARE",
+      "object": "government subsidies and emissions goals",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Biden's EV-friendly policies",
+      "relation": "CREATED",
+      "object": "economic bloodbath for the auto industry",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "gas prices",
+      "relation": "COMPARED_TO",
+      "object": "2020",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Republican Party",
+      "relation": "HOSTILITY_TOWARD",
+      "object": "electrification",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "SUITABLE_FOR",
+      "object": "small slice of the population",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Tim Stevens",
+      "relation": "WROTE",
+      "object": "opinion piece",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "presidential election",
+      "relation": "REACHED",
+      "object": "all-time highs",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "battery-powered cars",
+      "relation": "NEGATIVELY_IMPACTED",
+      "object": "adoption curve",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Republican candidate for president",
+      "relation": "CRITICIZED",
+      "object": "EV fans",
+      "source_doc": "doc_38"
+    },
+    {
+      "subject": "Apple",
+      "relation": "ACHIEVED",
+      "object": "world’s first trillion dollar brand",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "global spending on passenger EVs",
+      "relation": "INCREASED",
+      "object": "$388 billion in 2022",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "global spending on passenger EVs",
+      "relation": "INCREASED",
+      "object": "53% from the previous year",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "EVs",
+      "relation": "EXPECTED",
+      "object": "23% of all new car sales worldwide by 2025",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Kantar",
+      "relation": "SURVEYED",
+      "object": "4,000 people online across four countries",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "US",
+      "relation": "HAS_SHARE",
+      "object": "3% of car owners driving an EV",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Singapore",
+      "relation": "HAS_SHARE",
+      "object": "10% of its drivers using EVs",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "UK",
+      "relation": "HAS_SHARE",
+      "object": "5% of primary cars in use that are EVs",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Germany",
+      "relation": "HAS_SHARE",
+      "object": "5% of primary cars in use that are EVs",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "US",
+      "relation": "HAS_SHARE",
+      "object": "87% of car owners primarily drive gasoline cars",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Germany",
+      "relation": "HAS_SHARE",
+      "object": "66% of car owners primarily drive gasoline cars",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "UK",
+      "relation": "HAS_SHARE",
+      "object": "56% of car owners primarily drive gasoline cars",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Singapore",
+      "relation": "HAS_SHARE",
+      "object": "53% driving gasoline cars",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "US",
+      "relation": "PREFER",
+      "object": "gasoline car (58%)",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Germany",
+      "relation": "PREFER",
+      "object": "gasoline car (44%)",
+      "source_doc": "doc_39"
+    },
+    {
+      "subject": "Goldman Sachs Research",
+      "relation": "LEADS",
+      "object": "Kota Yuzawa",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "Kota Yuzawa",
+      "relation": "REPORTED",
+      "object": "bear case for EV sales",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EVs",
+      "relation": "DECREASED",
+      "object": "sales volume in 2024",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "UK",
+      "relation": "LOCATED_IN",
+      "object": "EV used car prices",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "HEVs",
+      "relation": "PRODUCES",
+      "object": "higher horsepower performance",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "PHEVs",
+      "relation": "PRODUCES",
+      "object": "higher horsepower performance",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EVs",
+      "relation": "DECREASED",
+      "object": "visibility on government policies",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EVs",
+      "relation": "INCREASED",
+      "object": "concerns about driving range",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "HEVs",
+      "relation": "HAS_SHARE",
+      "object": "significant advantage in payback period",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EVs",
+      "relation": "INCREASED",
+      "object": "demand for carbon neutrality",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EV sales volume",
+      "relation": "INCREASED",
+      "object": "21% year-over-year in 2024",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EV sales volume",
+      "relation": "DECREASED",
+      "object": "2% year-over-year",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "automakers",
+      "relation": "INVESTED_IN",
+      "object": "EVs",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "charging infrastructure",
+      "relation": "DECREASED",
+      "object": "visibility on EV market",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "HEVs",
+      "relation": "COMPETES_WITH",
+      "object": "EVs",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "EVs",
+      "relation": "SOLD",
+      "object": "1 to 2 million vehicles",
+      "source_doc": "doc_40"
+    },
+    {
+      "subject": "SEIA",
+      "relation": "FOUNDED_IN",
+      "object": "1974",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "SEIA",
+      "relation": "PARTNERED_WITH",
+      "object": "Wood Mackenzie Power & Renewables",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "SEIA",
+      "relation": "HAS_SHARE",
+      "object": "1,200 member companies",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "Texas",
+      "relation": "INCREASED",
+      "object": "$20 billion in total tax revenue",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "Texas landowners",
+      "relation": "INCREASED",
+      "object": "$29.5 billion",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "solar capacity",
+      "relation": "HAS_SHARE",
+      "object": "over 219 gigawatts (GW)",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "solar deployments",
+      "relation": "INCREASED",
+      "object": "average annual growth rate of 26%",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "solar industry",
+      "relation": "GENERATED",
+      "object": "over $60 billion of private investment",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "cost to install solar",
+      "relation": "DECREASED",
+      "object": "nearly 40%",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "average-sized residential system",
+      "relation": "DECREASED",
+      "object": "$40,000 to roughly $25,000",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "utility-scale prices",
+      "relation": "RANGE",
+      "object": "$16/MWh – $35/MWh",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "solar prices",
+      "relation": "DECREASED",
+      "object": "dramatically over the past 20 years",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "Americans",
+      "relation": "WORKED_IN",
+      "object": "solar at more than 10,000 companies",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "solar energy",
+      "relation": "LOCATED_IN",
+      "object": "United States",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "SEIA",
+      "relation": "REPORTED",
+      "object": "Top Workplace by the Washington Post",
+      "source_doc": "doc_41"
+    },
+    {
+      "subject": "Joe Biden",
+      "relation": "LEADS",
+      "object": "United States",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "Trump administration",
+      "relation": "DECREASED",
+      "object": "US-China relations",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "ANNOUNCED",
+      "object": "Countermeasures Against U.S. Defense Firms and Executives",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "U.S. Department of Commerce’s Bureau of Industry and Security",
+      "relation": "PRODUCES",
+      "object": "rules to impair China’s capability to produce advanced-node semiconductors",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "OPPOSED",
+      "object": "U.S. export control measures",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "MONITORED",
+      "object": "US-China trade war developments",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "ANNOUNCED",
+      "object": "retaliatory export controls on gallium, germanium, and antimony",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "BIS",
+      "relation": "REPORTED",
+      "object": "interim final rule to restrict PRC’s ability to purchase and manufacture semiconductors",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China’s Ministry of Commerce",
+      "relation": "STATED",
+      "object": "measures extend extraterritorial jurisdiction",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "U.S. arms sales",
+      "relation": "VIOLATED",
+      "object": "One-China principle",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "IMPLEMENTED",
+      "object": "countermeasures under the Anti-Foreign Sanctions Law",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "TRACKED",
+      "object": "key developments affecting bilateral ties",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "US",
+      "relation": "EXPANDED",
+      "object": "chip export control",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "VIEWED",
+      "object": "U.S. arms sales as a violation",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "BIS",
+      "relation": "RELEASED",
+      "object": "updated rules in October 2023 and April 2024",
+      "source_doc": "doc_42"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "nearly two-thirds of the world’s EVs",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "more than three-quarters of EV batteries",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "ACCOUNTED_FOR",
+      "object": "62 percent of global EV production in 2022",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "ACCOUNTED_FOR",
+      "object": "59 percent of global EV sales in 2022",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "77 percent of global battery manufacturing capacity in 2022",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "CATL",
+      "relation": "PRODUCES",
+      "object": "over one-half of global EV battery production",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "FDB",
+      "relation": "PRODUCES",
+      "object": "over one-half of global EV battery production",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "INVESTED_IN",
+      "object": "$230 billion in subsidies to the EV sector from 2009 to 2023",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "the global EV industry",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "75 percent of the world’s lithium-ion batteries",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "the global forefront of the electric vehicle and EV battery industries",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "COMPETES_WITH",
+      "object": "Chinese EV manufacturers",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "ACHIEVED",
+      "object": "10 million EV units production estimate in 2024",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "DECREASED",
+      "object": "EV production from 8.9 million vehicles in 2023 to 10 million in 2024",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "China",
+      "relation": "INCREASED",
+      "object": "EV production from 5,200 passenger vehicles in 1985 to 26.8 million in 2024",
+      "source_doc": "doc_43"
+    },
+    {
+      "subject": "Pew Research Center",
+      "relation": "CONDUCTED",
+      "object": "survey",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "10,329 U.S. adults",
+      "relation": "SURVEYED",
+      "object": "Pew Research Center",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "ANNOUNCED",
+      "object": "measures aimed at increasing EV adoption",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "EV production",
+      "relation": "INCREASED",
+      "object": "major automakers",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "electric vehicles’ share of all new U.S. car sales",
+      "relation": "ROSE",
+      "object": "8.5%",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "Democrats and Democratic-leaning independents",
+      "relation": "ARE",
+      "object": "most likely to consider purchasing an EV",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "68% of hybrid or electric vehicle owners",
+      "relation": "SAY",
+      "object": "they are very or somewhat likely to consider an EV",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "72% of those considering an EV",
+      "relation": "CITE",
+      "object": "helping the environment as a major reason",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "Biden administration",
+      "relation": "SET ASIDE",
+      "object": "$5 billion for EV charging stations",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "Americans",
+      "relation": "EXPRESS",
+      "object": "limited confidence in building necessary infrastructure",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "17% of Americans",
+      "relation": "SAY",
+      "object": "they are extremely or very confident in building infrastructure",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "30% of Americans",
+      "relation": "ARE",
+      "object": "somewhat confident in building infrastructure",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "53% of Americans",
+      "relation": "ARE",
+      "object": "not too or not at all confident in building infrastructure",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "public charging stations",
+      "relation": "ARE",
+      "object": "a potential obstacle to greater EV adoption",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "most EV owners",
+      "relation": "CHARGE",
+      "object": "their vehicles at home",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "some public chargers",
+      "relation": "FIND",
+      "object": "unreliable or limited in number",
+      "source_doc": "doc_44"
+    },
+    {
+      "subject": "EIA",
+      "relation": "PRODUCES",
+      "object": "energy data",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA",
+      "relation": "HAS_SHARE",
+      "object": "open source code",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA",
+      "relation": "LOCATED_IN",
+      "object": "GitHub",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Uranium fuel",
+      "relation": "USED_IN",
+      "object": "nuclear reactors",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Crude oil",
+      "relation": "INCLUDES",
+      "object": "gasoline",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Energy use",
+      "relation": "INCREASED",
+      "object": "homes",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Energy use",
+      "relation": "INCREASED",
+      "object": "commercial buildings",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Energy use",
+      "relation": "INCREASED",
+      "object": "manufacturing",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Energy use",
+      "relation": "INCREASED",
+      "object": "transportation",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA",
+      "relation": "REPORTED",
+      "object": "financial market analysis",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Greenhouse gas data",
+      "relation": "INCLUDES",
+      "object": "electric power plant emissions",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA products",
+      "relation": "SUBSCRIBED_TO",
+      "object": "email subscriptions",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA products",
+      "relation": "SUBSCRIBED_TO",
+      "object": "feeds",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA",
+      "relation": "ACHIEVED",
+      "object": "monthly and yearly energy forecasts",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "EIA",
+      "relation": "PARTNERED_WITH",
+      "object": "congress",
+      "source_doc": "doc_46"
+    },
+    {
+      "subject": "Cox Automotive Dealer Sentiment Index",
+      "relation": "REPORTED",
+      "object": "stable from Q1 to Q2 2024",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "Q2 current market index score",
+      "relation": "HAS_SHARE",
+      "object": "42",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "Q1 market outlook index",
+      "relation": "DECREASED",
+      "object": "from 51 to 44",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "Cox Automotive Chief Economist Jonathan Smoke",
+      "relation": "LEADS",
+      "object": "Cox Automotive",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "profit index",
+      "relation": "INCREASED",
+      "object": "for the first time since Q3 2021",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "cost index in Q2",
+      "relation": "HAS_SHARE",
+      "object": "at a record high",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "price pressure",
+      "relation": "DECREASED",
+      "object": "slightly from Q1",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "new-vehicle sales index",
+      "relation": "INCREASED",
+      "object": "with a Q2 reading of 53",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "inventory",
+      "relation": "HAS_SHARE",
+      "object": "returned to reasonable levels",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "interest rates",
+      "relation": "HIT",
+      "object": "a ceiling",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "dealer sentiment",
+      "relation": "IS",
+      "object": "likely worse than actual market conditions",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "costs",
+      "relation": "INCREASED",
+      "object": "for more than two years",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "consumer traffic sentiment",
+      "relation": "IMPROVED",
+      "object": "from Q1",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "dealer business",
+      "relation": "IS",
+      "object": "healthy",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "election season",
+      "relation": "IS",
+      "object": "breeding more concern",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "market uncertainty",
+      "relation": "IS",
+      "object": "the enemy",
+      "source_doc": "doc_47"
+    },
+    {
+      "subject": "2021 Infrastructure Investment and Jobs Act",
+      "relation": "FUNDED",
+      "object": "$7.5 billion in EV charging infrastructure",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "Inflation Reduction Act",
+      "relation": "PROVIDED",
+      "object": "tax credits for electric passenger vehicles",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "California",
+      "relation": "ANNOUNCED",
+      "object": "ban the sale of new internal combustion engine-powered vehicles by 2035",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "PwC analysis",
+      "relation": "FORECASTED",
+      "object": "EV charging market to grow nearly tenfold by 2030",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "27 million EVs",
+      "relation": "EXPECTED",
+      "object": "on the road by 2030",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "CPOs",
+      "relation": "ACCOUNT_FOR",
+      "object": "65% of the market’s value in 2040",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "hardware providers",
+      "relation": "ESTIMATED_TO_DIMINISH",
+      "object": "from 46% to 20% in 2040",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "number of charge points in the US",
+      "relation": "FORECASTED_TO_RISE",
+      "object": "from 4 million to 35 million by 2030",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "single-unit and multi-unit residential segments",
+      "relation": "ACCOUNT_FOR",
+      "object": "80% of all charge points by 2030",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "charging infrastructure",
+      "relation": "NEEDED",
+      "object": "to serve the needs of a new generation of EV owners",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "number of EVs in the US",
+      "relation": "FORECASTED_TO_CLIMB",
+      "object": "a steep hockey-stick trajectory",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "EV charging market",
+      "relation": "INCLUDES",
+      "object": "hardware, software, installers and charge point operators",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "EV charging stations",
+      "relation": "BUILT_BY",
+      "object": "CPOs",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "charging network",
+      "relation": "SHAPE",
+      "object": "the viability of all-electric vehicular transport in the US",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "charging needs",
+      "relation": "SATISFIED_BY",
+      "object": "national charging network",
+      "source_doc": "doc_48"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "HAS_SHARE",
+      "object": "Brexit",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "HAS_SHARE",
+      "object": "COVID-19",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "INCREASED",
+      "object": "unemployment rate",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "unemployment rate",
+      "relation": "DECREASED",
+      "object": "until 2020",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "unemployment rate",
+      "relation": "INCREASED",
+      "object": "spike in 2021",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "total earnings per week",
+      "relation": "INCREASED",
+      "object": "over time",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "GDP index",
+      "relation": "INCREASED",
+      "object": "until 2020",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "GDP index",
+      "relation": "DECREASED",
+      "object": "during COVID-19 period",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "trade",
+      "relation": "DECREASED",
+      "object": "following Brexit and COVID-19",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Wales",
+      "relation": "LOCATED_IN",
+      "object": "United Kingdom",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Northern Ireland",
+      "relation": "LOCATED_IN",
+      "object": "United Kingdom",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "academic literature",
+      "relation": "INVESTED_IN",
+      "object": "immediate research",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Box-Jenkins method",
+      "relation": "PRODUCES",
+      "object": "data analysis",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "neural network modeling",
+      "relation": "PRODUCES",
+      "object": "data analysis",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Google Trend analysis",
+      "relation": "PRODUCES",
+      "object": "data analysis",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Twitter-sentiment analysis",
+      "relation": "PRODUCES",
+      "object": "data analysis",
+      "source_doc": "doc_49"
+    },
+    {
+      "subject": "Test Company",
+      "relation": "FOUNDED_BY",
+      "object": "unknown",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "international equities",
+      "relation": "INCREASED",
+      "object": "7%",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "COMPETES_WITH",
+      "object": "international equities",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "China",
+      "relation": "DECREASED",
+      "object": "economic momentum",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "Chinese equities",
+      "relation": "PRODUCES",
+      "object": "30% tactical rebound",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "President-elect Trump",
+      "relation": "LEADS",
+      "object": "tariff campaign promises",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "European Central Bank",
+      "relation": "INCREASED",
+      "object": "easing",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "Japan",
+      "relation": "ACHIEVED",
+      "object": "record-high buyback announcements",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "Japan",
+      "relation": "LOCATED_IN",
+      "object": "Asia",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "India",
+      "relation": "INCREASED",
+      "object": "13%",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "Taiwan",
+      "relation": "INCREASED",
+      "object": "33%",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "eurozone",
+      "relation": "DECREASED",
+      "object": "proactive unified response",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "private companies",
+      "relation": "PARTNERED_WITH",
+      "object": "shareholder returns",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "renewable energy",
+      "relation": "PRODUCES",
+      "object": "electric vehicle supply chain",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "consumer spending",
+      "relation": "DECREASED",
+      "object": "confidence",
+      "source_doc": "doc_51"
+    },
+    {
+      "subject": "Samara Cohen",
+      "relation": "REPORTED",
+      "object": "market trends and ETF portfolio ideas",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Jay Jacobs",
+      "relation": "REPORTED",
+      "object": "thematic ETFs and investment opportunities",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Kristy Akullian, CFA",
+      "relation": "REPORTED",
+      "object": "2025 Investment Directions",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Karen Veraa-Perry, CFA",
+      "relation": "REPORTED",
+      "object": "Fed outlook for 2025",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Gargi Chaudhuri",
+      "relation": "REPORTED",
+      "object": "strategies to navigate the post-election landscape",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Kristy Akullian, CFA",
+      "relation": "REPORTED",
+      "object": "gold and oil as hedging tools",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Daniel Prince, CFA",
+      "relation": "REPORTED",
+      "object": "access to top U.S. companies",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Kristy Akullian, CFA",
+      "relation": "REPORTED",
+      "object": "2024 Fall Investment Directions",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Kristy Akullian, CFA",
+      "relation": "REPORTED",
+      "object": "Fed rate cut impact on investments",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Jeff Spiegel",
+      "relation": "REPORTED",
+      "object": "environmental tech breakthroughs",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Bitcoin ETPs",
+      "relation": "PRODUCES",
+      "object": "investor trends",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "U.S. growth",
+      "relation": "INCREASED",
+      "object": "investment directions for 2025",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "AI and geopolitics",
+      "relation": "LEADS",
+      "object": "new investment paths",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "Commodities",
+      "relation": "HAS_SHARE",
+      "object": "role in portfolios",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "North America",
+      "relation": "LOCATED_IN",
+      "object": "market implications",
+      "source_doc": "doc_52"
+    },
+    {
+      "subject": "S&P 500 energy sector",
+      "relation": "DECREASED",
+      "object": "10% in December 2024",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "S&P 500 energy sector",
+      "relation": "RETURNED",
+      "object": "5.72% at year’s end 2024",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "S&P 500",
+      "relation": "GAINED",
+      "object": "25% in 2024",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "energy sector",
+      "relation": "INCREASED",
+      "object": "20% per year for the three-year period ending December 2024",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "energy sector",
+      "relation": "INCREASED",
+      "object": "12.14% per year over the previous five years",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Oil Petroleum Exporting Countries+",
+      "relation": "MAY_BOOST",
+      "object": "production",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "U.S. economy",
+      "relation": "IS",
+      "object": "strong",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "China",
+      "relation": "IS",
+      "object": "experiencing economic challenges",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Europe",
+      "relation": "IS",
+      "object": "experiencing economic challenges",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Trump administration",
+      "relation": "SUPPORTS",
+      "object": "increased U.S. oil drilling",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Crude Oil",
+      "relation": "PEAK_PRICE",
+      "object": "$123.64",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Crude Oil",
+      "relation": "END_PRICE",
+      "object": "$71.89",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Natural Gas",
+      "relation": "PEAK_PRICE",
+      "object": "$9.48",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Natural Gas",
+      "relation": "END_PRICE",
+      "object": "$2.53",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Gasoline",
+      "relation": "PEAK_PRICE",
+      "object": "$5.01",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "Gasoline",
+      "relation": "END_PRICE",
+      "object": "$3.12",
+      "source_doc": "doc_53"
+    },
+    {
+      "subject": "EY",
+      "relation": "FOUNDED_BY",
+      "object": "Ernst & Young",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Vellayan Subbiah",
+      "relation": "REPORTED",
+      "object": "EY World Entrepreneur Of The Year™ 2024",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Extreme E",
+      "relation": "PARTNERED_WITH",
+      "object": "EY",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "ACQUIRED_BY",
+      "object": "NVIDIA",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "PRODUCES",
+      "object": "AI Business Model",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "LOCATED_IN",
+      "object": "India",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Bridget Walsh",
+      "relation": "REPORTED",
+      "object": "private equity value creation",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Morgan Malone",
+      "relation": "REPORTED",
+      "object": "frozen-foods powerhouse",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "HAS_SHARE",
+      "object": "long-term value",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "LEADS",
+      "object": "trust in capital markets",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Dr. Joost Smits",
+      "relation": "REPORTED",
+      "object": "reimagined mobility",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "Barbara Dimajo",
+      "relation": "REPORTED",
+      "object": "client AI Business Model adoption",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY Ecosystems",
+      "relation": "PRODUCES",
+      "object": "business transformation platform",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "INCREASED",
+      "object": "client trust",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "EY",
+      "relation": "ACHIEVED",
+      "object": "8.2% carbon footprint reduction",
+      "source_doc": "doc_54"
+    },
+    {
+      "subject": "AB",
+      "relation": "FOUNDED_BY",
+      "object": "Corporate Affiliate Program",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "AB",
+      "relation": "PARTNERED_WITH",
+      "object": "Columbia University’s Earth Institute",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "Columbia Climate School",
+      "relation": "FOUNDED_IN",
+      "object": "Corporate Affiliate Program",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "US",
+      "relation": "LEADS",
+      "object": "global economic conditions",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "euro area",
+      "relation": "LOCATED_IN",
+      "object": "Europe",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "UK",
+      "relation": "LOCATED_IN",
+      "object": "Europe",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "US household spending",
+      "relation": "INCREASED",
+      "object": "growth engine",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "Labor markets",
+      "relation": "HAS_SHARE",
+      "object": "robustness in EU and UK",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "China",
+      "relation": "DECREASED",
+      "object": "pricing power",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "AB",
+      "relation": "PRODUCES",
+      "object": "investment insights",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "multi-asset investors",
+      "relation": "CONSIDER",
+      "object": "high-quality equity exposure",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "US",
+      "relation": "EXPECTED_TO",
+      "object": "improve ex-US growth",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "real wage growth",
+      "relation": "INCREASED",
+      "object": "as inflation pressures waned",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "households",
+      "relation": "INCREASED",
+      "object": "savings rate in euro area and UK",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "confidence",
+      "relation": "EXPECTED_TO",
+      "object": "improve",
+      "source_doc": "doc_55"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "Chongqing",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "Chengdu",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Chongqing",
+      "relation": "PARTNERED_WITH",
+      "object": "Chengdu",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "Electric Vehicles",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "China",
+      "relation": "COMPETES_WITH",
+      "object": "Western brands",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "China",
+      "relation": "FOUNDED_IN",
+      "object": "Chengdu-Chongqing Economic Circle",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "ACQUIRED_BY",
+      "object": "China's auto manufacturers",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "China's auto manufacturers",
+      "relation": "LEADS",
+      "object": "global EV market",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Elon Musk",
+      "relation": "REPORTED",
+      "object": "China's auto manufacturers are competitive",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "BMW",
+      "relation": "COMPETES_WITH",
+      "object": "China's EV players",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Mercedes",
+      "relation": "COMPETES_WITH",
+      "object": "China's EV players",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Audi",
+      "relation": "COMPETES_WITH",
+      "object": "China's EV players",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "Sells",
+      "object": "vehicles from Chinese manufacturing facility",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "US",
+      "relation": "INCREASED",
+      "object": "trade tariffs",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "EU",
+      "relation": "INCREASED",
+      "object": "trade tariffs",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Southeast Asia",
+      "relation": "INVESTED_IN",
+      "object": "Chongqing-based auto players",
+      "source_doc": "doc_56"
+    },
+    {
+      "subject": "Allianz Global Investors",
+      "relation": "LEADS",
+      "object": "Global CIO equities",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Jonathan Ferro",
+      "relation": "PARTNERED_WITH",
+      "object": "Bloomberg TV",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Lisa Abramowicz",
+      "relation": "PARTNERED_WITH",
+      "object": "Bloomberg TV",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Annmarie Hordern",
+      "relation": "PARTNERED_WITH",
+      "object": "Bloomberg TV",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "Asia",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "LOCATED_IN",
+      "object": "North America",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Nomura International Wealth Management",
+      "relation": "LEADS",
+      "object": "Chief Investment Officer (CIO)",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "U.S. 10-year yield",
+      "relation": "INCREASED",
+      "object": "4.75% by 2025",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Private Markets",
+      "relation": "PRODUCES",
+      "object": "high returns",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Private equity",
+      "relation": "PRODUCES",
+      "object": "stability and strong returns",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "China",
+      "relation": "ACHIEVED",
+      "object": "tactical opportunities",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "FAVORS",
+      "object": "stable equity markets",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Japan",
+      "relation": "FAVORS",
+      "object": "stable equity markets",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Singapore",
+      "relation": "FAVORS",
+      "object": "stable equity markets",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "South Korea",
+      "relation": "DECREASED",
+      "object": "confidence",
+      "source_doc": "doc_57"
+    },
+    {
+      "subject": "Capital Group New Perspective Fund",
+      "relation": "FOUNDED_BY",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Capital Group Global Corporate Bond Fund Hedged",
+      "relation": "FOUNDED_BY",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Capital Group New World Fund",
+      "relation": "FOUNDED_BY",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Carl Kawaja",
+      "relation": "LEADS",
+      "object": "Capital Research and Management Company",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Irfan Furniturewala",
+      "relation": "LEADS",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Drew Macklis",
+      "relation": "LEADS",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Julie Wang Chou",
+      "relation": "LEADS",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Federal Reserve Bank of St. Louis",
+      "relation": "PARTNERED_WITH",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "China Statistics Bureau",
+      "relation": "PARTNERED_WITH",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "MSCI",
+      "relation": "PARTNERED_WITH",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Standard & Poor's",
+      "relation": "PARTNERED_WITH",
+      "object": "Capital Group",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Columbia",
+      "relation": "HAS_SHARE",
+      "object": "Carl Kawaja",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Brown University",
+      "relation": "HAS_SHARE",
+      "object": "Carl Kawaja",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Wharton",
+      "relation": "HAS_SHARE",
+      "object": "Irfan Furniturewala",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Iowa State",
+      "relation": "HAS_SHARE",
+      "object": "Irfan Furniturewala",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Harvard Business School",
+      "relation": "HAS_SHARE",
+      "object": "Drew Macklis",
+      "source_doc": "doc_58"
+    },
+    {
+      "subject": "Russell Investments",
+      "relation": "RESPONSIBLE_FOR",
+      "object": "investment decisions",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Russell Investments",
+      "relation": "PRODUCES",
+      "object": "material available on site",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "OPEC+",
+      "relation": "AGREED_TO",
+      "object": "extend production cuts until the end of 2024",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Russia",
+      "relation": "COMPETES_WITH",
+      "object": "Ukraine",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Hamas",
+      "relation": "ATTACKED",
+      "object": "Israel",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "China",
+      "relation": "SENTIMENT",
+      "object": "positive",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Japan",
+      "relation": "HAS",
+      "object": "positive macro and governance reforms",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "India",
+      "relation": "STRUCTURALLY_ATTRACTIVE",
+      "object": "but expensive",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Turkey",
+      "relation": "LOOKING_AT",
+      "object": "managers",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "UK equities",
+      "relation": "DISCOUNTED",
+      "object": "steeply",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Latin America",
+      "relation": "OPTIMISM",
+      "object": "continues",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "energy prices",
+      "relation": "EXPECTED_TO",
+      "object": "remain elevated",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "inflation",
+      "relation": "PRESSURE_ON",
+      "object": "investor sentiment",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "financials",
+      "relation": "ARE",
+      "object": "unattractive",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "high dividend yield stocks",
+      "relation": "LIKELY_TO",
+      "object": "languish",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "specialist managers",
+      "relation": "ARE",
+      "object": "critical to exploiting risk and opportunity",
+      "source_doc": "doc_59"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "FOUNDED_BY",
+      "object": "Elon Musk",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "FOUNDED_IN",
+      "object": "2003",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "LOCATED_IN",
+      "object": "Silicon Valley",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Roadster",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Model S",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Model X",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Model 3",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Model Y",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Cybertruck",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PRODUCES",
+      "object": "Tesla Semi",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "INCREASED",
+      "object": "1.8 million cars",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "HAS_SHARE",
+      "object": "top-selling EV brand",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "LEADS",
+      "object": "automotive industry",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Elon Musk",
+      "relation": "LEADS",
+      "object": "Tesla",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "INVESTED_IN",
+      "object": "energy generation and storage products",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "ACHIEVED",
+      "object": "$1 trillion market capitalization",
+      "source_doc": "doc_61"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "PRODUCES",
+      "object": "greenhouse gas emissions reduction",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "Electric vehicles",
+      "relation": "STRENGTHEN",
+      "object": "U.S. economy",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "LOCATED_IN",
+      "object": "North America",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "AVOIDED",
+      "object": "recession in 2022",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "gasoline prices",
+      "relation": "HIT",
+      "object": "$5 a gallon",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S. oil production",
+      "relation": "EQUALS",
+      "object": "U.S. oil consumption",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "STATUS",
+      "object": "net exporter of oil",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "oil prices",
+      "relation": "IMPACT",
+      "object": "U.S. economy",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "50% of vehicles",
+      "relation": "WILL_BE",
+      "object": "EVs in 2040",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S. use of gasoline and diesel",
+      "relation": "FALL",
+      "object": "by half",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S. oil production",
+      "relation": "HOLD",
+      "object": "constant at current levels",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "IS",
+      "object": "net exporter of oil and oil products",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "gasoline prices",
+      "relation": "UNDERMINE",
+      "object": "economy",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "consumer sentiment",
+      "relation": "DEPRESSED_BY",
+      "object": "high gas prices",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "EV adoption",
+      "relation": "SUGGESTS",
+      "object": "50% of vehicles will be EVs",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "U.S.",
+      "relation": "PROTECTS",
+      "object": "economy from recessions",
+      "source_doc": "doc_62"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "world in making and buying EVs",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "INCREASED",
+      "object": "EVs sold annually from 1.3 million to 6.8 million",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "world’s largest market for EVs in 2022",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "US",
+      "relation": "SELLS",
+      "object": "about 800,000 EVs in 2022",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "homegrown EV brands",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "Sino Auto Insights",
+      "relation": "LEADS",
+      "object": "research on transportation",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "Chinese government",
+      "relation": "INVESTED_IN",
+      "object": "new territory: cars powered entirely by batteries",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "PARTNERED_WITH",
+      "object": "Chinese battery tech researchers",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "COMPETES_WITH",
+      "object": "US, German, and Japanese legacy automakers",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "BOOSTED",
+      "object": "its quest to become a leader in climate policy",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "EV sector",
+      "relation": "GROWN",
+      "object": "during the pandemic",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "Tu Le",
+      "relation": "REPORTS",
+      "object": "forecasts are always too low",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "Chinese consumers",
+      "relation": "CULTIVATED",
+      "object": "a large group of young car buyers",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China’s car industry",
+      "relation": "WAS",
+      "object": "a powerhouse in manufacturing traditional internal-combustion cars",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "China",
+      "relation": "BROKE_AWAY_FROM",
+      "object": "established technology",
+      "source_doc": "doc_63"
+    },
+    {
+      "subject": "California Management Review",
+      "relation": "PUBLISHED_AT",
+      "object": "UC Berkeley",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Mokter Hossain",
+      "relation": "REPORTED",
+      "object": "California Management Review",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Elon Musk",
+      "relation": "COMPETES_WITH",
+      "object": "BYD",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "BYD",
+      "relation": "SURPASSED",
+      "object": "Tesla",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Tesla",
+      "relation": "LEADS",
+      "object": "electric vehicle sector",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Chinese EV car companies",
+      "relation": "THREATENING",
+      "object": "western EV companies",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Global sales of battery electric vehicles (BEVs)",
+      "relation": "PROJECTED_TO_REACH",
+      "object": "13.3 million units in 2024",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Global sales of battery electric vehicles (BEVs)",
+      "relation": "ACCOUNTING_FOR",
+      "object": "16.2% of global passenger vehicle sales",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "9.6 million BEVs",
+      "relation": "MARKING",
+      "object": "12% market share",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "OEMs",
+      "relation": "INVESTED_IN",
+      "object": "shift to EVs",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "OEMs",
+      "relation": "FORMING_PARTNERSHIPS",
+      "object": "mitigate dominance of specific regions",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "electric motor market",
+      "relation": "LOCATED_IN",
+      "object": "mainland China",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "EV industry",
+      "relation": "EXPERIENCING",
+      "object": "significant growth and transformation",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "regulations and milestones for electric vehicles",
+      "relation": "REMAINING",
+      "object": "strong",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "supply chain for EVs",
+      "relation": "EVOLVING",
+      "object": "in-house development of electrified propulsion components",
+      "source_doc": "doc_64"
+    },
+    {
+      "subject": "Ilaria Mazzocco",
+      "relation": "TESTIFIED_BEFORE",
+      "object": "U.S.-China Economic and Security Review Commission",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "largest automotive market in the world",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "electric vehicles (EVs)",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Chinese companies",
+      "relation": "GROWTH",
+      "object": "electric vehicle sector",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Chinese EV exports",
+      "relation": "POSES_CHALLENGE_TO",
+      "object": "United States",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Vehicles made in China",
+      "relation": "ATTRACTIVE_TO",
+      "object": "consumers worldwide",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "U.S. automotive companies",
+      "relation": "COMPETES_WITH",
+      "object": "Chinese EV manufacturers",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "China",
+      "relation": "ACHIEVED",
+      "object": "successful industrial policy in EV industry",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Government interventions",
+      "relation": "ENABLED",
+      "object": "domestic industry growth",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Technological advancements",
+      "relation": "MAGNIFIED",
+      "object": "consumer acceptance of EVs",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Existing automotive companies",
+      "relation": "DISMISSED",
+      "object": "EV technology",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Chinese competitors",
+      "relation": "GRASPED_OPPORTUNITY",
+      "object": "EV technology",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Cost of vehicles made in China",
+      "relation": "UNDERMINES",
+      "object": "production efforts in the United States",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "China",
+      "relation": "INCREASED",
+      "object": "exports of electric vehicles",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "U.S.-China Economic and Security Review Commission",
+      "relation": "HEARD_TESTIMONY_FROM",
+      "object": "Ilaria Mazzocco",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "Electric vehicle industry",
+      "relation": "INFLUENCES",
+      "object": "global automotive sector",
+      "source_doc": "doc_65"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "nearly two-thirds of the world’s EVs",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "more than three-quarters of EV batteries",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "ACCOUNTED_FOR",
+      "object": "62 percent of global EV production in 2022",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "ACCOUNTED_FOR",
+      "object": "59 percent of global EV sales in 2022",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "77 percent of global battery manufacturing capacity in 2022",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "CATL",
+      "relation": "PRODUCES",
+      "object": "over one-half of global EV battery production",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "FDB",
+      "relation": "PRODUCES",
+      "object": "over one-half of global EV battery production",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "INVESTED_IN",
+      "object": "$230 billion in subsidies to the EV sector from 2009 to 2023",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "LEADS",
+      "object": "the global EV industry",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "HAS_SHARE",
+      "object": "75 percent of the world’s lithium-ion batteries",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "LOCATED_IN",
+      "object": "the global forefront of the electric vehicle and EV battery industries",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China’s EV industry",
+      "relation": "BENEFITED_FROM",
+      "object": "aggressive industrial policy",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China’s EV and EV battery companies",
+      "relation": "BENEFITED_FROM",
+      "object": "public research and development investment in EVs",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "10 million EV units in 2024",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "8.9 million vehicles in 2023",
+      "source_doc": "doc_66"
+    },
+    {
+      "subject": "China",
+      "relation": "INCREASED",
+      "object": "PHEV sales by 98% in Q2 2024 vs. Q2 2023",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "China",
+      "relation": "PRODUCES",
+      "object": "more than a million PHEVs sold in one quarter",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "France",
+      "relation": "INCREASED",
+      "object": "hybrid sales by 40% in Q2 2024 vs. Q2 2023",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "Spain",
+      "relation": "INCREASED",
+      "object": "hybrid sales by 27% in Q2 2024 vs. Q2 2023",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "Norway",
+      "relation": "INCREASED",
+      "object": "full and mild hybrid sales by 69% in Q2 2024 vs. Q2 2023",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "US",
+      "relation": "INCREASED",
+      "object": "total EV sales by 14% in Q2 2024",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "US",
+      "relation": "INCREASED",
+      "object": "hybrid sales by 28% year on year",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "EU top 5",
+      "relation": "HAS_SHARE",
+      "object": "32% hybrid market share",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "Switzerland",
+      "relation": "HAS_SHARE",
+      "object": "33% hybrid market share",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "Netherlands",
+      "relation": "HAS_SHARE",
+      "object": "29% hybrid market share",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "electrified vehicle market",
+      "relation": "REPORTED",
+      "object": "50% market share in Q2 2024",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "ICE sales",
+      "relation": "DECREASED",
+      "object": "9% in Q2 2024",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "ICE sales",
+      "relation": "DECREASED",
+      "object": "4% in the US in Q2 2024",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "electrified market share",
+      "relation": "HAS_SHARE",
+      "object": "19% year-to-date",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "BEV and hybrid market shares",
+      "relation": "HAS_SHARE",
+      "object": "7% and 10% respectively",
+      "source_doc": "doc_67"
+    },
+    {
+      "subject": "The Motley Fool",
+      "relation": "FOUNDED_IN",
+      "object": "1993",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "The Motley Fool",
+      "relation": "LOCATED_IN",
+      "object": "Fool.com",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "The Motley Fool",
+      "relation": "PARTNERED_WITH",
+      "object": "The Motley Fool Foundation",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive stocks",
+      "relation": "PARTNERED_WITH",
+      "object": "investors",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive stocks",
+      "relation": "LOCATED_IN",
+      "object": "consumer durables sector",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "Ford",
+      "relation": "COMPETES_WITH",
+      "object": "Hyundai",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automakers",
+      "relation": "INCREASED",
+      "object": "market share",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive companies",
+      "relation": "DECREASED",
+      "object": "future product spending",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automakers",
+      "relation": "INVESTED_IN",
+      "object": "EVs",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive companies",
+      "relation": "HAS_SHARE",
+      "object": "dividends",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive companies",
+      "relation": "REPORTED",
+      "object": "financial statements",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive companies",
+      "relation": "LEADS",
+      "object": "cash reserves",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive stocks",
+      "relation": "PRODUCES",
+      "object": "replacement market",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automakers",
+      "relation": "ACHIEVED",
+      "object": "fresh products",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "automotive companies",
+      "relation": "Sells",
+      "object": "vehicles",
+      "source_doc": "doc_68"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PRODUCES",
+      "object": "proprietary research",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LEADS",
+      "object": "live webcast series",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Tanya Ott",
+      "relation": "HOSTS",
+      "object": "Deloitte's webcast series",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "INVESTED_IN",
+      "object": "new electrified models",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "electric vehicles",
+      "relation": "INCREASED",
+      "object": "sales over two-million-vehicle mark",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "COVID-19",
+      "relation": "DISRUPTED",
+      "object": "global sales and manufacturing",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "REPORTED",
+      "object": "electric vehicle market forecast",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "United Kingdom",
+      "relation": "LOCATED_IN",
+      "object": "major market",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "OEMs",
+      "relation": "COMPETES_WITH",
+      "object": "new-entrant OEMs",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte Insights app",
+      "relation": "PROVIDES",
+      "object": "information",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "HAS_SHARE",
+      "object": "CPE credits",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "electric vehicle market",
+      "relation": "ACHIEVED",
+      "object": "significant growth leading up to 2030",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "PARTNERED_WITH",
+      "object": "research centers",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "Sells",
+      "object": "personalized content",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "Deloitte",
+      "relation": "LOCATED_IN",
+      "object": "automotive industry",
+      "source_doc": "doc_69"
+    },
+    {
+      "subject": "McKinsey",
+      "relation": "REPORTED",
+      "object": "annual sales of electrified passenger vehicles exceeded ten million units in 2022",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "McKinsey",
+      "relation": "PROJECTED",
+      "object": "sales will reach roughly 40 million in 2030",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "United States",
+      "relation": "HAS_SHARE",
+      "object": "2.6 million ports available in 2022",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "United States",
+      "relation": "NEEDS",
+      "object": "9.5 million ports by 2025",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "United States",
+      "relation": "NEEDS",
+      "object": "28.0 million ports by 2030",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "EVs",
+      "relation": "COMPETES_WITH",
+      "object": "internal combustion engine (ICE) vehicles",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "McKinsey Mobility Consumer Pulse Survey",
+      "relation": "ASKED",
+      "object": "EV drivers and prospective buyers about their thoughts on charging",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "skeptical EV buyers",
+      "relation": "PREFER",
+      "object": "to buy at least one more traditional ICE car before switching to an EV",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "80 percent of survey respondents",
+      "relation": "BELIEVE",
+      "object": "current availability is insufficient",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "15 percent of survey respondents",
+      "relation": "WORRY",
+      "object": "future network will not be robust enough",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "70 percent of current EV owners",
+      "relation": "STATE",
+      "object": "dissatisfied with the current infrastructure",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "10 percent of current EV owners",
+      "relation": "AGREE",
+      "object": "that the current infrastructure is sufficient",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "EV industry stakeholders",
+      "relation": "NEED",
+      "object": "to understand customer needs",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "charging network",
+      "relation": "FALLS_SHORT",
+      "object": "of consumer expectations for convenience",
+      "source_doc": "doc_70"
+    },
+    {
+      "subject": "public-charger availability",
+      "relation": "EQUIVALENT_TO",
+      "object": "current gas stations",
+      "source_doc": "doc_70"
+    }
+  ],
+  "elapsed": 669.4461250305176
+}
